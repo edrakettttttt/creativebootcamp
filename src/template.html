@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{instellingen.paginatitel}}</title>
+<meta name="description" content="{{instellingen.omschrijving}}">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#E9ECE5">
+<link rel="canonical" href="https://creativebootcamp.nl/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:url" content="https://creativebootcamp.nl/">
+<meta property="og:title" content="{{instellingen.paginatitel}}">
+<meta property="og:description" content="{{instellingen.omschrijving}}">
+<meta property="og:image" content="https://creativebootcamp.nl/img/bootcamp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="head.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="s-brief" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="var(--sc,var(--lemon))"/><circle cx="50" cy="50" r="13" fill="var(--sd,var(--ink))"/></symbol>
+  <symbol id="s-direct" viewBox="0 0 100 100"><path d="M24 16 L86 50 L24 84Z" fill="var(--sc,var(--tomato))" stroke="var(--sc,var(--tomato))" stroke-width="16" stroke-linejoin="round"/></symbol>
+  <symbol id="s-make" viewBox="0 0 100 100"><rect x="4" y="22" width="62" height="62" rx="12" fill="var(--sd,var(--ink))"/><rect x="30" y="6" width="64" height="64" rx="12" fill="var(--sc,var(--cobalt))" transform="rotate(8 62 38)"/></symbol>
+  <symbol id="s-judge" viewBox="0 0 100 50"><path d="M0 25 Q50 -18 100 25 Q50 68 0 25Z" fill="var(--sc,var(--green))"/><circle cx="50" cy="25" r="16" fill="#fff"/><circle cx="54" cy="24" r="8" fill="var(--ink)"/></symbol>
+  <symbol id="s-finish" viewBox="0 0 100 100"><polygon id="sealpts" fill="var(--sc,var(--pink))" stroke="var(--sc,var(--pink))" stroke-width="7" stroke-linejoin="round" points="50,6 94,50 50,94 6,50"/><path d="M33 51 L45 63 L68 38" fill="none" stroke="var(--sd,var(--ink))" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="s-chev" viewBox="0 0 100 60"><path d="M12 50 L50 14 L88 50" fill="none" stroke="var(--sc,var(--ink))" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="s-chev3" viewBox="0 0 100 100"><g fill="none" stroke="var(--sc,var(--tomato))" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M14 38 L50 12 L86 38"/><path d="M14 64 L50 38 L86 64"/><path d="M14 90 L50 64 L86 90"/></g></symbol>
+</svg>
+
+<!-- ============ intro ============ -->
+<div id="intro" aria-hidden="true">
+  <div class="gen" id="gen">
+    <p class="gen-prompt"><span id="genPrompt"></span><i class="caret"></i></p>
+    <div class="gen-outwrap">
+      <p class="gen-out" id="genOut"></p>
+      <svg class="strike" viewBox="0 0 1000 300" preserveAspectRatio="none"><path pathLength="1" d="M14 58 Q 500 14 990 46 Q 470 86 26 148 Q 520 108 982 140 Q 500 186 44 250 Q 520 214 966 232"/></svg>
+      <span class="gen-note">middelmaat.</span>
+    </div>
+    <p class="gen-meta" id="genMeta">gegenereerd in 0,8 sec · je concurrent kreeg dezelfde</p>
+  </div>
+  <div class="card" style="--c:var(--lemon)"><div class="card-top"><span>1 / 5</span><span>briefen is prompten</span></div><svg class="card-s" style="--sc:var(--ink);--sd:var(--lemon)"><use href="#s-brief"/></svg><span class="card-w" style="--to:150%">briefen</span></div>
+  <div class="card" style="--c:var(--tomato)"><div class="card-top"><span>2 / 5</span><span>dan de regie</span></div><svg class="card-s" style="--sc:var(--ink)"><use href="#s-direct"/></svg><span class="card-w" style="--to:118%">regisseren</span></div>
+  <div class="card" style="--c:var(--cobalt);--on:var(--paper)"><div class="card-top"><span>3 / 5</span><span>dan maken</span></div><svg class="card-s" style="--sc:var(--lemon)"><use href="#s-make"/></svg><span class="card-w" style="--to:150%">maken</span></div>
+  <div class="card" style="--c:var(--green)"><div class="card-top"><span>4 / 5</span><span>dan kijken</span></div><svg class="card-s" style="--sc:var(--ink)" viewBox="0 0 100 100"><use href="#s-judge" y="25" width="100" height="50"/></svg><span class="card-w" style="--to:116%">beoordelen</span></div>
+  <div class="card" style="--c:var(--pink)"><div class="card-top"><span>5 / 5</span><span>dan afmaken</span></div><svg class="card-s" style="--sc:var(--ink);--sd:var(--pink)"><use href="#s-finish"/></svg><span class="card-w" style="--to:128%">opleveren</span></div>
+</div>
+<button id="skip" type="button">sla intro over</button>
+
+<!-- ============ hero ============ -->
+<header class="wrap top">
+  <a class="logo" href="#top" aria-label="Creative Bootcamp, naar boven"><svg viewBox="0 0 60 72" aria-hidden="true"><path d="M8 26 L30 8 L52 26" stroke="var(--tomato)"/><path d="M8 45 L30 27 L52 45" stroke="var(--cobalt)"/><path d="M8 64 L30 46 L52 64" stroke="var(--ink)"/></svg><span>Creative<br>Bootcamp</span></a>
+  <span class="mono top-mid">{{menu.midden}}</span>
+  <a class="pill" href="{{instellingen.calendly}}" target="_blank" rel="noopener noreferrer"><i></i>{{menu.knop}}</a>
+</header>
+
+<main id="top">
+<section class="wrap hero" id="hero">
+  <div class="hero-grid">
+    <div class="hero-main">
+      <div class="hero-h">
+        <h1 aria-label="{{hero.aria}}">
+          <span class="line" aria-hidden="true"><span class="line-in">{{hero.regel1}}</span></span>
+          <span class="line" aria-hidden="true"><span class="line-in">{{hero.regel2}}</span></span>
+          <span class="line" aria-hidden="true"><span class="line-in">{{hero.regel3_voor}} <span class="jij">{{hero.regel3_accent}}<svg viewBox="0 0 120 16" preserveAspectRatio="none"><path pathLength="1" d="M3 11 Q 28 2 58 9 T 117 6"/></svg></span> {{hero.regel3_na}}</span></span>
+        </h1>
+      </div>
+      <div class="hero-sub">
+        <p class="lede fade">{{hero.intro}}</p>
+        <div class="cta fade">
+          <a class="pill" href="{{instellingen.calendly}}" target="_blank" rel="noopener noreferrer"><i></i>{{hero.knop1}}</a>
+          <a class="pill ghost" href="#traject">{{hero.knop2}}</a>
+        </div>
+      </div>
+    </div>
+    <div class="art" id="art">
+      <div class="fl f-sun" data-amp="5"><span class="fl-in"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="var(--lemon)"/></svg></span></div>
+      <div class="arch"><img src="img/hero.jpg" alt="Trainer Harm Teunisse op het podium, midden in een uitleg" width="1133" height="1700"></div>
+      <div class="fl f-sq" data-amp="9"><span class="fl-in"><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="17" fill="var(--cobalt)"/></svg></span></div>
+      <div class="fl f-tri" data-amp="11"><span class="fl-in"><svg viewBox="0 0 100 100"><use href="#s-chev3"/></svg></span></div>
+      <div class="fl f-seal" data-amp="7"><span class="fl-in"><svg viewBox="0 0 100 100"><use href="#s-finish"/></svg></span></div>
+      <div class="fl f-eye" data-amp="8"><span class="fl-in"><svg viewBox="0 0 100 50" id="eye"><path d="M0 25 Q50 -18 100 25 Q50 68 0 25Z" fill="var(--green)"/><circle cx="50" cy="25" r="16" fill="#fff"/><circle id="pupil" cx="50" cy="25" r="8" fill="var(--ink)"/></svg></span></div>
+      <svg class="doo" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 4 L34 24 L54 20 L38 32 L50 52 L30 38 L12 54 L22 32 L4 22 L26 24Z"/></svg>
+      <p class="hand art-note">{{hero.handschrift_regel1}}<br>{{hero.handschrift_regel2}}<svg viewBox="0 0 64 30"><path d="M2 6 C 20 26 40 26 58 14 M48 9 L59 14 L51 24"/></svg></p>
+      <button class="mono replay fade" id="replay" type="button">intro opnieuw</button>
+    </div>
+  </div>
+</section>
+
+<div class="mq" aria-label="De vijf domeinen: briefen, regisseren, maken, beoordelen, opleveren. In 90 dagen.">
+  <div class="mq-t" aria-hidden="true"><span>briefen</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg><span>regisseren</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg><span>maken</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg><span>beoordelen</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg><span>opleveren</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg><span>90 dagen</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg></div>
+  <div class="mq-t" aria-hidden="true"><span>briefen</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg><span>regisseren</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg><span>maken</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg><span>beoordelen</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg><span>opleveren</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg><span>90 dagen</span><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg></div>
+</div>
+
+<!-- ============ middelmaat ============ -->
+<section class="wrap sec" id="middelmaat">
+  <div class="avg-grid">
+    <div>
+      <p class="mono eyebrow rv"><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg>{{middelmaat.label}}</p>
+      <h2 class="h2 rv">{{middelmaat.titel}}</h2>
+      <p class="lede rv">{{middelmaat.alinea1}}</p>
+      <p class="lede rv">{{middelmaat.alinea2}}</p>
+      <p class="lede rv">{{middelmaat.alinea3}}</p>
+    </div>
+    <div class="sheet rv" id="sheet">
+      <div class="sheet-head mono"><span>concept_linkedin_v3_definitief.docx</span><span>AI</span></div>
+      <p class="sheet-txt">In het <button type="button" class="cl">snel veranderende landschap</button> van vandaag is AI <button type="button" class="cl">niet langer een luxe, maar een noodzaak</button>. Door <button type="button" class="cl">de kracht van AI te omarmen</button> tillen wij teams <button type="button" class="cl">naar een hoger niveau</button>. Laten we samen <button type="button" class="cl">de toekomst vormgeven</button> en een echte <button type="button" class="cl">gamechanger</button> zijn voor jouw organisatie.</p>
+      <div class="sheet-foot">
+        <p class="hand" id="sheetNote" aria-live="polite">{{middelmaat.oefening}}</p>
+        <span class="score" id="score">0 / 6</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ domeinen ============ -->
+<section class="domsec sec" id="domeinen">
+  <div class="wrap">
+    <div class="dom-top">
+      <div>
+        <h2 class="h2 rv">{{domeinen.titel}}</h2>
+        <svg class="thread" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 40 C 120 4 180 66 300 36 S 470 6 560 40 S 610 70 640 40 S 600 6 660 30 S 860 66 996 22"/></svg>
+      </div>
+      <p class="lede rv">{{domeinen.intro}}</p>
+    </div>
+    <ol class="doms" id="doms">
+      <li class="dom" style="--c:var(--lemon)">
+        <button class="dom-head" type="button" aria-expanded="false"><span class="dom-n">1</span><span class="dom-v">briefen</span></button>
+        <div class="dom-wrap"><div class="dom-body"><span class="dom-w" aria-hidden="true">briefen</span><p class="dom-nl">briefen is prompten</p><p class="dom-t">{{domeinen.briefen.tekst}}</p><p class="dom-after"><b>daarna</b>{{domeinen.briefen.daarna}}</p></div></div>
+        <svg class="dom-s" style="--sc:var(--ink);--sd:var(--lemon)" aria-hidden="true"><use href="#s-brief"/></svg>
+      </li>
+      <li class="dom" style="--c:var(--tomato)">
+        <button class="dom-head" type="button" aria-expanded="false"><span class="dom-n">2</span><span class="dom-v">regisseren</span></button>
+        <div class="dom-wrap"><div class="dom-body"><span class="dom-w" aria-hidden="true">regisseren</span><p class="dom-nl">dan de regie</p><p class="dom-t">{{domeinen.regisseren.tekst}}</p><p class="dom-after"><b>daarna</b>{{domeinen.regisseren.daarna}}</p><p class="hand spear">speerpunt</p></div></div>
+        <svg class="dom-s" style="--sc:var(--ink)" aria-hidden="true"><use href="#s-direct"/></svg>
+      </li>
+      <li class="dom" style="--c:var(--cobalt);--on:var(--paper)">
+        <button class="dom-head" type="button" aria-expanded="false"><span class="dom-n">3</span><span class="dom-v">maken</span></button>
+        <div class="dom-wrap"><div class="dom-body"><span class="dom-w" aria-hidden="true">maken</span><p class="dom-nl">dan maken</p><p class="dom-t">{{domeinen.maken.tekst}}</p><p class="dom-after"><b>daarna</b>{{domeinen.maken.daarna}}</p></div></div>
+        <svg class="dom-s" style="--sc:var(--lemon)" aria-hidden="true"><use href="#s-make"/></svg>
+      </li>
+      <li class="dom is-open" style="--c:var(--green)">
+        <button class="dom-head" type="button" aria-expanded="true"><span class="dom-n">4</span><span class="dom-v">beoordelen</span></button>
+        <div class="dom-wrap"><div class="dom-body"><span class="dom-w" aria-hidden="true">beoordelen</span><p class="dom-nl">dan kijken</p><p class="dom-t">{{domeinen.beoordelen.tekst}}</p><p class="dom-after"><b>daarna</b>{{domeinen.beoordelen.daarna}}</p><p class="hand spear">speerpunt</p></div></div>
+        <svg class="dom-s" style="--sc:var(--ink)" viewBox="0 0 100 100" aria-hidden="true"><use href="#s-judge" y="25" width="100" height="50"/></svg>
+      </li>
+      <li class="dom" style="--c:var(--pink)">
+        <button class="dom-head" type="button" aria-expanded="false"><span class="dom-n">5</span><span class="dom-v">opleveren</span></button>
+        <div class="dom-wrap"><div class="dom-body"><span class="dom-w" aria-hidden="true">opleveren</span><p class="dom-nl">dan afmaken</p><p class="dom-t">{{domeinen.opleveren.tekst}}</p><p class="dom-after"><b>daarna</b>{{domeinen.opleveren.daarna}}</p></div></div>
+        <svg class="dom-s" style="--sc:var(--ink);--sd:var(--pink)" aria-hidden="true"><use href="#s-finish"/></svg>
+      </li>
+    </ol>
+    <div class="mind">
+      <p class="hand rv">de rode draad →</p>
+      <p class="rv">{{domeinen.rode_draad}} <span>{{domeinen.rode_draad_grijs}}</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ traject ============ -->
+<section class="wrap sec" id="traject">
+  <div class="tr-top">
+    <div>
+      <p class="mono eyebrow rv"><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg>{{traject.label}}</p>
+      <h2 class="h2 rv">{{traject.titel}}</h2>
+    </div>
+    <p class="day" aria-hidden="true">dag <b id="dayN">90</b></p>
+  </div>
+  <div class="track" id="track" aria-hidden="true"><div class="track-fill"></div><i></i><i></i></div>
+  <ol class="phases">
+    <li class="ph rv" style="--c:var(--lemon);--r:-1.2deg"><span class="mono">{{traject.fase1.periode}}</span><h3>{{traject.fase1.titel}}</h3><p>{{traject.fase1.tekst}}</p></li>
+    <li class="ph rv" style="--c:var(--cobalt);--on:var(--paper);--r:.9deg"><span class="mono">{{traject.fase2.periode}}</span><h3>{{traject.fase2.titel}}</h3><p>{{traject.fase2.tekst}}</p></li>
+    <li class="ph rv" style="--c:var(--green);--r:-.7deg"><span class="mono">{{traject.fase3.periode}}</span><h3>{{traject.fase3.titel}}</h3><p>{{traject.fase3.tekst}}</p></li>
+  </ol>
+  <div class="tr-end rv">
+    <p>{{traject.slot}}</p>
+    <a class="pill" href="{{instellingen.calendly}}" target="_blank" rel="noopener noreferrer"><i></i>{{menu.knop}}</a>
+  </div>
+</section>
+
+<!-- ============ aanbod ============ -->
+<section class="domsec sec" id="aanbod">
+  <div class="wrap">
+    <h2 class="h2 rv">{{aanbod.titel}}</h2>
+    <div class="offer">
+      <article class="of of-a rv" style="--c:var(--lemon)">
+        <span class="mono">{{aanbod.bootcamp.label}}</span>
+        <h3>{{aanbod.bootcamp.titel}}</h3>
+        <p class="dur">{{aanbod.bootcamp.duur}}</p>
+        <ul>
+          <li><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg>{{aanbod.bootcamp.punt1}}</li>
+          <li><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg>{{aanbod.bootcamp.punt2}}</li>
+          <li><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg>{{aanbod.bootcamp.punt3}}</li>
+          <li><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg>{{aanbod.bootcamp.punt4}}</li>
+          <li><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg>{{aanbod.bootcamp.punt5}}</li>
+        </ul>
+        <div class="of-cta"><a class="pill" href="{{instellingen.calendly}}" target="_blank" rel="noopener noreferrer"><i></i>{{menu.knop}}</a><button type="button" class="pill ghost" data-form="offerte">{{aanbod.bootcamp.knop_offerte}}</button></div>
+        <span class="thumb"><img src="img/bootcamp.jpg" alt="Een team aan tafel tijdens een training van Creative Bootcamp" loading="lazy"></span>
+        <svg class="of-chev" viewBox="0 0 100 100" style="--sc:var(--ink)" aria-hidden="true"><use href="#s-chev3"/></svg>
+      </article>
+      <article class="of rv" style="--c:var(--pink)">
+        <span class="mono">{{aanbod.online.label}}</span>
+        <h3>{{aanbod.online.titel}}</h3>
+        <p class="dur">{{aanbod.online.duur}}</p>
+        <p>{{aanbod.online.tekst}}</p>
+        <p class="hand">{{aanbod.online.handschrift}}</p>
+        <button type="button" class="pill ghost" data-form="toegang">{{aanbod.online.knop}}</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ bewijs ============ -->
+<section class="nums" aria-label="Cijfers" style="margin-top:clamp(14px,1.6vw,22px)">
+  <div class="wrap">
+    <div class="nums-g">
+      <div class="num rv"><b {{cijfers.cijfer1_attr}}>{{cijfers.cijfer1}}</b><p>{{cijfers.cijfer1_tekst}}</p></div>
+      <div class="num rv"><b {{cijfers.cijfer2_attr}}>{{cijfers.cijfer2}}</b><p>{{cijfers.cijfer2_tekst}}</p></div>
+      <div class="num rv"><b {{cijfers.cijfer3_attr}}>{{cijfers.cijfer3}}</b><p>{{cijfers.cijfer3_tekst}}</p></div>
+    </div>
+    <p class="mono nums-cap rv">{{cijfers.klanten}}</p>
+  </div>
+</section>
+
+<!-- ============ trainer ============ -->
+<section class="wrap sec" id="trainer">
+  <div class="about">
+    <div class="about-pics rv">
+      <svg class="blob" viewBox="0 0 100 100" aria-hidden="true"><use href="#s-finish"/></svg>
+      <div class="big"><img src="img/harm-ij.jpg" alt="Harm Teunisse zit lachend op een betonblok aan het IJ in Amsterdam" loading="lazy"></div>
+      <div class="small"><img src="img/harm-lezing.jpg" alt="Harm tijdens een training, hij wijst iets aan" loading="lazy"></div>
+      <p class="hand">{{trainer.handschrift}}</p>
+    </div>
+    <div>
+      <p class="mono eyebrow rv"><svg viewBox="0 0 100 60" aria-hidden="true"><use href="#s-chev"/></svg>{{trainer.label}}</p>
+      <h2 class="h2 rv">{{trainer.titel}}</h2>
+      <p class="lede rv">{{trainer.alinea1}}</p>
+      <p class="lede rv">{{trainer.alinea2}}</p>
+      <ul class="brands rv" aria-label="Merken waar Harm voor werkte">{{trainer.merken_html}}</ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ einde ============ -->
+<footer class="end" id="contact">
+  <div class="wrap">
+    <p class="end-big" id="endBig" aria-hidden="true">{{contact.groot}}</p>
+    <div class="end-g">
+      <div>
+        <p class="lede">{{contact.tekst}}</p>
+        <p class="mail"><span id="mailTxt">{{instellingen.email}}</span><button type="button" id="mailBtn">kopieer</button></p>
+      </div>
+      <div class="end-cta"><a class="pill" href="{{instellingen.calendly}}" target="_blank" rel="noopener noreferrer"><i></i>{{contact.knop}}</a><button type="button" class="end-link" data-form="contact">{{contact.knop_bericht}}</button></div>
+    </div>
+    <div class="foot mono"><span>{{contact.voet_links}}</span><span>{{contact.voet_rechts}}</span></div>
+  </div>
+</footer>
+
+<nav class="dock" id="dock" aria-label="Secties">
+  <span class="dock-b" id="dockB"></span>
+  <a href="#top" data-s="hero">start</a><a href="#domeinen" data-s="domeinen">domeinen</a><a href="#traject" data-s="traject">traject</a><a href="#aanbod" data-s="aanbod">aanbod</a><a href="#contact" data-s="contact">contact</a>
+</nav>
+
+<!-- ============ formulier ============ -->
+<dialog class="dlg" id="dlg" aria-labelledby="dlgTitle">
+  <div class="dlg-in">
+    <button type="button" class="dlg-x" data-close aria-label="Sluiten">×</button>
+    <h2 id="dlgTitle">{{formulieren.contact.titel}}</h2>
+    <p class="dlg-lede" id="dlgLede">{{formulieren.contact.intro}}</p>
+    <form id="dlgForm" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="{{instellingen.web3forms_sleutel}}">
+      <input type="hidden" name="subject" value="Bericht via creativebootcamp.nl">
+      <input type="hidden" name="from_name" value="creativebootcamp.nl">
+      <input type="hidden" name="formulier" value="contact">
+      <div class="hp" aria-hidden="true"><label>Laat dit vakje leeg <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+      <div class="fld"><label for="f-naam">naam</label><input id="f-naam" name="naam" type="text" autocomplete="name" maxlength="120" required></div>
+      <div class="fld"><label for="f-email">e-mail</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+      <div class="fld" data-for="offerte toegang"><label for="f-org">organisatie <small data-for="toegang">(mag leeg)</small></label><input id="f-org" name="organisatie" type="text" data-req="offerte" autocomplete="organization" maxlength="160"></div>
+      <div class="fld" data-for="offerte"><label for="f-team">teamgrootte</label><select id="f-team" name="teamgrootte" data-req="offerte"><option value="">kies</option><option>tot 6 mensen</option><option>6 tot 12 mensen</option><option>12 tot 25 mensen</option><option>meer dan 25 mensen</option></select></div>
+      <div class="fld" data-for="offerte"><label for="f-start">gewenste start <small>(mag leeg)</small></label><input id="f-start" name="gewenste_start" type="text" maxlength="120" placeholder="bijvoorbeeld maart 2027"></div>
+      <div class="fld" data-for="offerte contact"><label for="f-bericht"><span data-for="contact">bericht</span><span data-for="offerte">waar loopt je team tegenaan? <small>(mag leeg)</small></span></label><textarea id="f-bericht" name="bericht" maxlength="4000" data-req="contact"></textarea></div>
+      <p class="dlg-msg" id="dlgMsg" role="alert"></p>
+      <div class="dlg-foot">
+        <p class="dlg-priv">{{formulieren.privacy}}</p>
+        <button class="pill" id="dlgSend" type="submit"><i></i>{{formulieren.verzenden}}</button>
+      </div>
+    </form>
+    <div class="dlg-done" id="dlgDone" hidden>
+      <p>{{formulieren.bedankt}}</p>
+      <button type="button" class="pill ghost" data-close>sluiten</button>
+    </div>
+  </div>
+</dialog>
+<script type="application/json" id="dlgTxt">{{formulieren.json}}</script>
+
+<script src="site.js"></script>
+<script src="forms.js"></script>
+</body>
+</html>

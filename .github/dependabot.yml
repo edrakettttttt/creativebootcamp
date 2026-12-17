@@ -1,0 +1,10 @@
+# Eén keer per maand één voorstel om de GitHub Actions bij te werken.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]

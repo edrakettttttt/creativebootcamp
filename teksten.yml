@@ -1,0 +1,145 @@
+# ==========================================================
+#  TEKSTEN VAN CREATIVEBOOTCAMP.NL
+# ==========================================================
+#  Zo pas je een tekst aan:
+#  1. Klik op GitHub rechtsboven in dit bestand op het potloodje.
+#  2. Wijzig alleen de tekst achter de dubbele punt of tussen de aanhalingstekens.
+#  3. Klik op "Commit changes". Na ongeveer een minuut staat het live.
+#
+#  Spelregels:
+#  - Laat de namen vóór de dubbele punt (zoals "titel:") staan.
+#  - Zet een tekst met een dubbele punt erin tussen "aanhalingstekens".
+#  - *woord* tussen sterretjes = het brede accent in koppen.
+#  - Ging er iets mis? Dan blijft de oude versie gewoon online staan
+#    en krijg je een mail van GitHub. Herstel de tekst of vraag Claude.
+# ==========================================================
+
+instellingen:
+  paginatitel: "Creative Bootcamp | AI-training voor marcom teams in 90 dagen"
+  omschrijving: "Een nieuw soort AI-training voor marketing- en communicatieteams. 90 dagen briefen, regisseren, maken, beoordelen en opleveren met AI. Door Harm Teunisse."
+  calendly: "https://calendly.com/harmteunisse/ask-me-anything-about-ai"
+  email: "info@harmteunisse.nl"
+  # Sleutel van web3forms.com. Daarmee komen formulieren in je mail binnen.
+  web3forms_sleutel: "VUL-HIER-JE-SLEUTEL-IN"
+
+menu:
+  midden: "een nieuw soort AI-training · 90 dagen"
+  knop: "plan een kennismaking"
+
+hero:
+  regel1: "De AI is"
+  regel2: "getraind."
+  regel3_voor: "Nu"
+  regel3_accent: "jij"
+  regel3_na: "nog."
+  intro: "Vraag AI om een cijfer tussen 0 en 10 en je krijgt een 7. Die 7 belandt in je content, je plannen en je beslissingen. Creative Bootcamp is een nieuw soort AI-training: 90 dagen creatieve spierkracht voor teams die daar bovenuit willen."
+  knop1: "plan een kennismaking"
+  knop2: "bekijk het traject"
+  handschrift_regel1: "AI-training."
+  handschrift_regel2: "voor mensen."
+
+middelmaat:
+  label: "waarom nu"
+  titel: "iedereen krijgt dezelfde *7.*"
+  alinea1: "Een taalmodel geeft het meest waarschijnlijke antwoord. Vraag om een cijfer en je krijgt een 7. Vraag om een campagne, een plan of een strategie en je krijgt ook een 7."
+  alinea2: "Zo sturen teams ongemerkt dezelfde kant op, in hun content en in hun beslissingen. Tot ze elkaar daar tegenkomen. Alles gaat op elkaar lijken, en dat begint bij een team dat de tools half bedient."
+  alinea3: "Daarom start deze training bij de fundamenten: hoe een model werkt, waar de 7 vandaan komt en hoe je er met een scherpe brief omheen stuurt."
+  oefening: "eerste oefening. pak de rode pen en streep weg wat je al duizend keer las."
+
+domeinen:
+  titel: "vijf domeinen. *één aanpak.*"
+  intro: "De training volgt het creatieve proces, van vraag tot oplevering. In elk domein werk je met AI: hoe de modellen werken, welke tool bij welke klus past en waar het misgaat. Regisseren en beoordelen krijgen de meeste uren."
+  briefen:
+    tekst: "Je leert hoe een taalmodel leest: context, rol, doel, voorbeelden en kaders. Eerst het probleem scherp, dan pas de tool."
+    daarna: "schrijf je een brief waar een collega én een model mee aan de slag kan."
+  regisseren:
+    tekst: "Je kiest het model dat bij de klus past en stuurt bij in rondes. Met referenties, tegenvoorbeelden en werkwijzen die het hele team deelt."
+    daarna: "krijg je in minder rondes een versie waar je iets mee kunt."
+  maken:
+    tekst: "Tekst, beeld, video en audio maken met de tools van nu, gecombineerd met échte foto's, échte video en ontwerp. Je bouwt een assistent die jullie merk en toon kent."
+    daarna: "draai je een kleine productie van begin tot eind."
+  beoordelen:
+    tekst: "Je leert waar de 7 vandaan komt en hoe je slop herkent. In tekst en beeld, en ook in plannen en strategische keuzes. Je laat een model tegenspreken, niet meepraten."
+    daarna: "kun je zeggen waarom iets zwak is en wat er anders moet."
+  opleveren:
+    tekst: "Schrappen, verfijnen en controleren. Je loopt feiten na, haalt de AI-tics eruit en maakt het werk af tot het van jullie is."
+    daarna: "staat er een handtekening onder. Die van jou."
+  rode_draad: "Creatieve spierkracht. De teams die het hardst trainen, komen bovendrijven. Ze kennen de fundamenten, zien slop van ver en durven hun eigen werkwijze opnieuw te bekijken."
+  rode_draad_grijs: "Met een leeg vel als het moet."
+
+traject:
+  label: "het traject"
+  titel: "90 dagen. *drie fases.*"
+  fase1:
+    periode: "fase 1 · dag 1 tot 30"
+    titel: "scherpstellen"
+    tekst: "De fundamenten van AI, briefen en regisseren. Je team leert hoe de modellen werken en hoe je ze aanstuurt. De online lessen lopen deze maand mee."
+  fase2:
+    periode: "fase 2 · dag 31 tot 60"
+    titel: "maken"
+    tekst: "Eigen opdrachten in de tools, van tekst tot beeld en video. Wat werkt, leggen we vast als werkwijze voor het hele team."
+  fase3:
+    periode: "fase 3 · dag 61 tot 90"
+    titel: "aanscherpen"
+    tekst: "Beoordelen en opleveren. Slop herkennen, benoemen en beter maken. In content en in plannen."
+  slot: "Na 90 dagen werkt je team met één aanpak in plaats van tien losse trucs. En ziet het zelf wat boven de 7 uitkomt."
+
+aanbod:
+  titel: "twee manieren om *in te stappen.*"
+  bootcamp:
+    label: "voor teams · de AI-training"
+    titel: "Creative Bootcamp"
+    duur: "90 dagen"
+    punt1: "alle vijf domeinen, in de tools en op het eigen werk van je team"
+    punt2: "de fundamenten van AI, zodat elke nieuwe tool sneller went"
+    punt3: "één gedeelde werkwijze voor briefen en beoordelen"
+    punt4: "trainingen met de hele groep, bij jullie op locatie"
+    punt5: "30 dagen online lessen inbegrepen"
+    knop_offerte: "vraag een offerte aan"
+  online:
+    label: "los te volgen · online"
+    titel: "30 dagen online"
+    duur: "in je eigen tempo"
+    tekst: "Korte lessen per domein, met een oefening in AI op je eigen werk. Voor wie zelf wil beginnen, zonder het hele team."
+    handschrift: "zit standaard in het traject van 90 dagen."
+    knop: "vraag toegang aan"
+
+cijfers:
+  cijfer1: "9,2"
+  cijfer1_tekst: "gemiddeld cijfer van deelnemers."
+  cijfer2: "70+"
+  cijfer2_tekst: "teams getraind."
+  cijfer3: "30+"
+  cijfer3_tekst: "klanten die terugkwamen voor een vervolg."
+  klanten: "onder meer teams van KPN · Samsung · Miele · bol · Hogeschool van Amsterdam · Prinses Máxima Centrum"
+
+trainer:
+  label: "wie er voor de groep staat"
+  titel: "twintig jaar maker. vier jaar *trainer.*"
+  alinea1: "Harm Teunisse is creatief strateeg. Hij werkte twintig jaar op het snijvlak van creativiteit, marketing en technologie en staat sinds vier jaar voor de groep."
+  alinea2: "Geen tool-show en geen demo-circus. Wel een team dat de tools goed bedient en ziet wat er beter kan."
+  merken: "Vodafone, Ziggo, Basic-Fit, BNNVARA, ID&T, ABN AMRO, Ring"
+  handschrift: "Harm, je trainer"
+
+contact:
+  groot: "nu jij."
+  tekst: "Elke maand op een 7 schuift je team verder naar het midden. Plan een kennismaking van 20 minuten. Daarna weet je of deze training bij je team past."
+  knop: "plan een kennismaking"
+  knop_bericht: "of stuur een bericht"
+  voet_links: "© 2026 Creative Bootcamp · een traject van Harm Teunisse"
+  voet_rechts: "gemaakt met een brief, regie en een rode pen"
+
+formulieren:
+  toegang:
+    titel: "toegang tot *30 dagen online.*"
+    intro: "Laat je gegevens achter. Je hoort van Harm zodra de online lessen openstaan."
+  contact:
+    titel: "stuur een *bericht.*"
+    intro: "Vraag, idee of twijfel? Harm reageert binnen twee werkdagen."
+  offerte:
+    titel: "vraag een *offerte* aan."
+    intro: "Vertel kort over je team. Je krijgt binnen twee werkdagen een voorstel op maat."
+  privacy: "Harm gebruikt je gegevens alleen om te reageren op je bericht."
+  verzenden: "verstuur"
+  bedankt: "Verstuurd. Harm neemt binnen twee werkdagen contact op."
+  fout: "Dat ging mis. Probeer het opnieuw of mail naar info@harmteunisse.nl."
