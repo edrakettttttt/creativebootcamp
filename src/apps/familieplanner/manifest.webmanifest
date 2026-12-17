@@ -1,0 +1,21 @@
+{
+  "name": "Familie",
+  "short_name": "Familie",
+  "start_url": "https://claude.ai/artifact/5QXU1etAB5mA22uaUU4sio",
+  "display": "browser",
+  "background_color": "#FBFEF9",
+  "theme_color": "#FBFEF9",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

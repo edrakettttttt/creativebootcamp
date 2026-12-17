@@ -94,7 +94,7 @@ fs.writeFileSync(path.join(dist, 'index.html'), html);
 for (const name of ['style.css', 'site.js', 'head.js', 'forms.js', 'favicon.svg', 'robots.txt', 'sitemap.xml', 'CNAME']) {
   fs.copyFileSync(path.join(src, name), path.join(dist, name));
 }
-for (const dir of ['img', 'fonts']) fs.cpSync(path.join(src, dir), path.join(dist, dir), { recursive: true });
+for (const dir of ['img', 'fonts', 'apps']) fs.cpSync(path.join(src, dir), path.join(dist, dir), { recursive: true });
 fs.writeFileSync(path.join(dist, '.nojekyll'), '');
 fs.copyFileSync(path.join(dist, 'index.html'), path.join(dist, '404.html'));
 console.log('Klaar: dist/ gebouwd (' + Math.round(html.length / 1024) + ' kB html).');
