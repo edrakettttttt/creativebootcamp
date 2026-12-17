@@ -9,19 +9,23 @@ const hero=$('#hero'),intro=$('#intro');
 /* rangstrepen: domein n krijgt n chevrons */
 $$('.dom-n').forEach((el,i)=>{const NS='http://www.w3.org/2000/svg',r=document.createElement('span');r.className='rank';r.setAttribute('aria-hidden','true');for(let k=0;k<=i;k++){const s=document.createElementNS(NS,'svg'),u=document.createElementNS(NS,'use');s.setAttribute('viewBox','0 0 100 60');u.setAttribute('href','#s-chev');s.appendChild(u);r.appendChild(s)}el.appendChild(r)});
 
-/* kopregels uitrekken tot de volle maat */
+/* kopregels uitrekken tot de volle maat.
+   Meten gebeurt op een onzichtbare kopie, zodat de zichtbare kop nooit verspringt. */
 function fit(){
-  const box=$('.hero-h');if(!box)return;const W=box.clientWidth-2;
+  const box=$('.hero-h'),h1=box&&$('h1',box);if(!h1)return;const W=box.clientWidth-2;if(W<=0)return;
   $$('.line',hero).forEach(line=>{
-    const el=$('.line-in',line),prev=el.style.cssText;
-    el.style.setProperty('transition','none','important');el.style.transform='none';
+    const c=$('.line-in',line).cloneNode(true);
+    c.removeAttribute('class');c.setAttribute('aria-hidden','true');
+    c.style.cssText='position:absolute;left:-9999px;top:0;display:inline-block;white-space:nowrap;visibility:hidden;pointer-events:none;transition:none;transform:none';
+    h1.appendChild(c);
     let lo=50,hi=150;
-    for(let i=0;i<8;i++){const mid=(lo+hi)/2;el.style.fontStretch=mid+'%';if(el.getBoundingClientRect().width>W)hi=mid;else lo=mid}
-    el.style.cssText=prev;line.style.setProperty('--fit',lo.toFixed(1));
+    for(let i=0;i<8;i++){const mid=(lo+hi)/2;c.style.fontStretch=mid+'%';if(c.getBoundingClientRect().width>W)hi=mid;else lo=mid}
+    c.remove();
+    const v=lo.toFixed(1);if(line.style.getPropertyValue('--fit')!==v)line.style.setProperty('--fit',v);
   });
 }
 if(document.fonts){document.fonts.ready.then(fit);document.fonts.addEventListener&&document.fonts.addEventListener('loadingdone',fit);document.fonts.load&&document.fonts.load("850 80px Anybody").then(fit,()=>{})}
-addEventListener('resize',fit);addEventListener('load',fit);fit();setInterval(fit,600);
+addEventListener('resize',fit);addEventListener('load',fit);fit();
 if('ResizeObserver' in window)new ResizeObserver(fit).observe($('.hero-h'));
 
 /* ---------- intro ---------- */

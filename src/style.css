@@ -96,7 +96,6 @@ h1{font-size:15.4cqw;font-weight:850;line-height:.9}
 .line{display:block;overflow:hidden;padding-block:.05em .1em;margin-block:-.05em -.1em;white-space:nowrap}
 .line-in{display:inline-block;font-stretch:calc(var(--fit,100)*1%);transition:font-stretch .55s cubic-bezier(.3,1.5,.4,1),transform 1s var(--ease)}
 .line:nth-child(1){--fit:150}.line:nth-child(2){--fit:126}.line:nth-child(3){--fit:104}
-@media (hover:hover){.line:hover .line-in{font-stretch:50%}}
 .jij{position:relative;display:inline-block}
 .jij svg{position:absolute;left:-4%;bottom:-.02em;width:108%;height:.2em;overflow:visible}
 .jij path{fill:none;stroke:var(--tomato);stroke-width:8;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:6;stroke-dashoffset:0;transition:stroke-dashoffset .9s cubic-bezier(.5,0,.3,1) 2.3s}
