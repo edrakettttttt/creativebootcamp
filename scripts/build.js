@@ -59,7 +59,7 @@ if (/VUL-HIER/.test(inst.web3forms_sleutel)) console.warn('LET OP: de Web3Forms-
 
 /* ---- afgeleide waarden (al veilig gemaakt, gaan zonder extra bewerking de pagina in) ---- */
 const raw = {};
-raw['hero.aria'] = esc([t.hero.regel1, t.hero.regel2, t.hero.regel3_voor, t.hero.regel3_accent, t.hero.regel3_na].join(' '));
+raw['hero.aria'] = esc([t.hero.regel1, t.hero.regel2, t.hero.regel3_voor, t.hero.regel3_accent].join(' ') + t.hero.regel3_na);
 raw['trainer.merken_html'] = String(t.trainer.merken).split(',').map((s) => s.trim()).filter(Boolean).map((s) => `<li>${esc(s)}</li>`).join('');
 for (const k of ['cijfer1', 'cijfer2', 'cijfer3']) {
   const m = String(t.cijfers[k]).match(/^(\d+)(?:,(\d+))?(\D*)$/);
@@ -71,7 +71,7 @@ for (const k of ['cijfer1', 'cijfer2', 'cijfer3']) {
 }
 const f = t.formulieren;
 raw['formulieren.json'] = JSON.stringify({
-  toegang: { titel: f.toegang.titel, intro: f.toegang.intro },
+  workshop: { titel: f.workshop.titel, intro: f.workshop.intro },
   contact: { titel: f.contact.titel, intro: f.contact.intro },
   offerte: { titel: f.offerte.titel, intro: f.offerte.intro },
   fout: f.fout,

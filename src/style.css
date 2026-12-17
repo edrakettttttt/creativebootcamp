@@ -99,7 +99,7 @@ h1{font-size:15.4cqw;font-weight:850;line-height:.9}
 @media (hover:hover){.line:hover .line-in{font-stretch:50%}}
 .jij{position:relative;display:inline-block}
 .jij svg{position:absolute;left:-4%;bottom:-.02em;width:108%;height:.2em;overflow:visible}
-.jij path{fill:none;stroke:var(--tomato);stroke-width:8;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset .55s cubic-bezier(.5,0,.3,1) 2.5s}
+.jij path{fill:none;stroke:var(--tomato);stroke-width:8;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:6;stroke-dashoffset:0;transition:stroke-dashoffset .9s cubic-bezier(.5,0,.3,1) 2.3s}
 .hero-sub{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:end;margin-top:clamp(26px,3.4vw,48px)}
 .hero-sub .lede{max-width:30em}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
@@ -126,7 +126,7 @@ h1{font-size:15.4cqw;font-weight:850;line-height:.9}
 html.rm .replay{display:none}
 /* hero vóór de entree */
 html.js .hero:not(.play) .line-in{transform:translateY(115%);font-stretch:50%;transition:none}
-html.js .hero:not(.play) .jij path{stroke-dashoffset:1;transition:none}
+html.js .hero:not(.play) .jij path{stroke-dashoffset:6;transition:none}
 html.js .hero:not(.play) .arch{clip-path:inset(100% 0 0 0 round 999px 999px 26px 26px)}
 .hero.play .arch{clip-path:inset(0 round 999px 999px 26px 26px)}
 html.js .hero:not(.play) .arch img{transform:scale(1.35)}

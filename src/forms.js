@@ -4,7 +4,7 @@ const dlg=document.getElementById('dlg');if(!dlg||!dlg.showModal)return;
 const form=document.getElementById('dlgForm'),done=document.getElementById('dlgDone'),msg=document.getElementById('dlgMsg'),btn=document.getElementById('dlgSend');
 const title=document.getElementById('dlgTitle'),lede=document.getElementById('dlgLede');
 const txt=JSON.parse(document.getElementById('dlgTxt').textContent);
-const subjects={toegang:'Aanvraag toegang 30 dagen online',contact:'Bericht via creativebootcamp.nl',offerte:'Offerte-aanvraag Creative Bootcamp'};
+const subjects={workshop:'Aanvraag losse workshop',contact:'Bericht via creativebootcamp.nl',offerte:'Offerte-aanvraag Creative Bootcamp'};
 let opener=null;
 
 /* *woord* tussen sterretjes wordt het brede accent. Bewust zonder innerHTML. */

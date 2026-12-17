@@ -27,16 +27,17 @@ menu:
   knop: "plan een kennismaking"
 
 hero:
-  regel1: "De AI is"
-  regel2: "getraind."
-  regel3_voor: "Nu"
-  regel3_accent: "jij"
-  regel3_na: "nog."
-  intro: "Vraag AI om een cijfer tussen 0 en 10 en je krijgt een 7. Die 7 belandt in je content, je plannen en je beslissingen. Creative Bootcamp is een nieuw soort AI-training: 90 dagen creatieve spierkracht voor teams die daar bovenuit willen."
+  regel1: "Train je"
+  regel2: "team in AI"
+  regel3_voor: "zonder"
+  # regel3_accent krijgt de rode streep eronder, regel3_na plakt er direct achter.
+  regel3_accent: "slop"
+  regel3_na: "."
+  intro: "Vraag AI om een cijfer en je krijgt een 7. Die 7 belandt ook in je content en je plannen. Creative Bootcamp traint je team in 90 dagen om daar bovenuit te komen."
   knop1: "plan een kennismaking"
   knop2: "bekijk het traject"
-  handschrift_regel1: "AI-training."
-  handschrift_regel2: "voor mensen."
+  handschrift_regel1: "AI-training voor"
+  handschrift_regel2: "smaakmakers."
 
 middelmaat:
   label: "waarom nu"
@@ -96,13 +97,13 @@ aanbod:
     punt4: "trainingen met de hele groep, bij jullie op locatie"
     punt5: "30 dagen online lessen inbegrepen"
     knop_offerte: "vraag een offerte aan"
-  online:
-    label: "los te volgen · online"
-    titel: "30 dagen online"
-    duur: "in je eigen tempo"
-    tekst: "Korte lessen per domein, met een oefening in AI op je eigen werk. Voor wie zelf wil beginnen, zonder het hele team."
-    handschrift: "zit standaard in het traject van 90 dagen."
-    knop: "vraag toegang aan"
+  workshops:
+    label: "los te boeken · per onderwerp"
+    titel: "Losse workshops"
+    duur: "tool of vakgebied"
+    tekst: "Een training in de tools zelf, of in één vakgebied binnen marketing: content, video, PR en woordvoering, strategie en meer."
+    handschrift: "kies wat je team nu nodig heeft."
+    knop: "vraag een workshop aan"
 
 cijfers:
   cijfer1: "9,2"
@@ -117,22 +118,22 @@ trainer:
   label: "wie er voor de groep staat"
   titel: "twintig jaar maker. vier jaar *trainer.*"
   alinea1: "Harm Teunisse is creatief strateeg. Hij werkte twintig jaar op het snijvlak van creativiteit, marketing en technologie en staat sinds vier jaar voor de groep."
-  alinea2: "Geen tool-show en geen demo-circus. Wel een team dat de tools goed bedient en ziet wat er beter kan."
+  alinea2: "Demo's laat hij weinig zien (die staan al op LinkedIn). Je team werkt aan eigen opdrachten, tot het de tools goed bedient en zelf ziet wat er beter kan."
   merken: "Vodafone, Ziggo, Basic-Fit, BNNVARA, ID&T, ABN AMRO, Ring"
   handschrift: "Harm, je trainer"
 
 contact:
   groot: "nu jij."
-  tekst: "Elke maand op een 7 schuift je team verder naar het midden. Plan een kennismaking van 20 minuten. Daarna weet je of deze training bij je team past."
+  tekst: "Een 7 haalt je team ook zonder training. Voor alles daarboven plan je een kennismaking van 20 minuten. Daarna weet je of dit bij je team past."
   knop: "plan een kennismaking"
   knop_bericht: "of stuur een bericht"
   voet_links: "© 2026 Creative Bootcamp · een traject van Harm Teunisse"
   voet_rechts: "gemaakt met een brief, regie en een rode pen"
 
 formulieren:
-  toegang:
-    titel: "toegang tot *30 dagen online.*"
-    intro: "Laat je gegevens achter. Je hoort van Harm zodra de online lessen openstaan."
+  workshop:
+    titel: "vraag een *workshop* aan."
+    intro: "Vertel welke tool of welk vakgebied je zoekt. Harm reageert binnen twee werkdagen."
   contact:
     titel: "stuur een *bericht.*"
     intro: "Vraag, idee of twijfel? Harm reageert binnen twee werkdagen."

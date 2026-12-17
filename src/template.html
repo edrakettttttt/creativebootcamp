@@ -66,7 +66,7 @@
         <h1 aria-label="{{hero.aria}}">
           <span class="line" aria-hidden="true"><span class="line-in">{{hero.regel1}}</span></span>
           <span class="line" aria-hidden="true"><span class="line-in">{{hero.regel2}}</span></span>
-          <span class="line" aria-hidden="true"><span class="line-in">{{hero.regel3_voor}} <span class="jij">{{hero.regel3_accent}}<svg viewBox="0 0 120 16" preserveAspectRatio="none"><path pathLength="1" d="M3 11 Q 28 2 58 9 T 117 6"/></svg></span> {{hero.regel3_na}}</span></span>
+          <span class="line" aria-hidden="true"><span class="line-in">{{hero.regel3_voor}} <span class="jij">{{hero.regel3_accent}}<svg viewBox="0 0 120 16" preserveAspectRatio="none"><path pathLength="1" d="M3 11 Q 28 2 58 9 T 117 6"/></svg></span>{{hero.regel3_na}}</span></span>
         </h1>
       </div>
       <div class="hero-sub">
@@ -203,12 +203,12 @@
         <svg class="of-chev" viewBox="0 0 100 100" style="--sc:var(--ink)" aria-hidden="true"><use href="#s-chev3"/></svg>
       </article>
       <article class="of rv" style="--c:var(--pink)">
-        <span class="mono">{{aanbod.online.label}}</span>
-        <h3>{{aanbod.online.titel}}</h3>
-        <p class="dur">{{aanbod.online.duur}}</p>
-        <p>{{aanbod.online.tekst}}</p>
-        <p class="hand">{{aanbod.online.handschrift}}</p>
-        <button type="button" class="pill ghost" data-form="toegang">{{aanbod.online.knop}}</button>
+        <span class="mono">{{aanbod.workshops.label}}</span>
+        <h3>{{aanbod.workshops.titel}}</h3>
+        <p class="dur">{{aanbod.workshops.duur}}</p>
+        <p>{{aanbod.workshops.tekst}}</p>
+        <p class="hand">{{aanbod.workshops.handschrift}}</p>
+        <button type="button" class="pill ghost" data-form="workshop">{{aanbod.workshops.knop}}</button>
       </article>
     </div>
   </div>
@@ -280,10 +280,10 @@
       <div class="hp" aria-hidden="true"><label>Laat dit vakje leeg <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
       <div class="fld"><label for="f-naam">naam</label><input id="f-naam" name="naam" type="text" autocomplete="name" maxlength="120" required></div>
       <div class="fld"><label for="f-email">e-mail</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
-      <div class="fld" data-for="offerte toegang"><label for="f-org">organisatie <small data-for="toegang">(mag leeg)</small></label><input id="f-org" name="organisatie" type="text" data-req="offerte" autocomplete="organization" maxlength="160"></div>
+      <div class="fld" data-for="offerte workshop"><label for="f-org">organisatie</label><input id="f-org" name="organisatie" type="text" data-req="offerte workshop" autocomplete="organization" maxlength="160"></div>
       <div class="fld" data-for="offerte"><label for="f-team">teamgrootte</label><select id="f-team" name="teamgrootte" data-req="offerte"><option value="">kies</option><option>tot 6 mensen</option><option>6 tot 12 mensen</option><option>12 tot 25 mensen</option><option>meer dan 25 mensen</option></select></div>
       <div class="fld" data-for="offerte"><label for="f-start">gewenste start <small>(mag leeg)</small></label><input id="f-start" name="gewenste_start" type="text" maxlength="120" placeholder="bijvoorbeeld maart 2027"></div>
-      <div class="fld" data-for="offerte contact"><label for="f-bericht"><span data-for="contact">bericht</span><span data-for="offerte">waar loopt je team tegenaan? <small>(mag leeg)</small></span></label><textarea id="f-bericht" name="bericht" maxlength="4000" data-req="contact"></textarea></div>
+      <div class="fld" data-for="offerte contact workshop"><label for="f-bericht"><span data-for="contact">bericht</span><span data-for="workshop">welke tool of welk vakgebied?</span><span data-for="offerte">waar loopt je team tegenaan? <small>(mag leeg)</small></span></label><textarea id="f-bericht" name="bericht" maxlength="4000" data-req="contact workshop"></textarea></div>
       <p class="dlg-msg" id="dlgMsg" role="alert"></p>
       <div class="dlg-foot">
         <p class="dlg-priv">{{formulieren.privacy}}</p>
