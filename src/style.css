@@ -405,3 +405,11 @@ button.pill{cursor:pointer}
 .dlg-done p{font-size:20px;line-height:1.4;font-weight:500}
 .dlg .pill[disabled]{opacity:.55;pointer-events:none}
 @media (max-width:600px){.dlg{border-radius:24px;box-shadow:6px 6px 0 var(--ink)}}
+
+/* pijl van het handschrift naar de trainer op de foto */
+.art-arrow{position:absolute;z-index:4;left:2%;top:18.5%;width:34%;overflow:visible;pointer-events:none;transition:opacity .5s 3.5s}
+.art-arrow path{fill:none;stroke:var(--tomato);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+html.js .hero:not(.play) .art-arrow{opacity:0;transition:none}
+/* handschrift links van de foto houden, ook op tablet en mobiel */
+@media (max-width:900px){.art-note{left:-14%}}
+@media (max-width:600px){.art-note{left:-8%}}
