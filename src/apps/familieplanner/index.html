@@ -19,7 +19,7 @@
 // Bij een gewoon bezoek wordt het adres stil ?go, zodat Zet op beginscherm dat adres bewaart.
 var standalone = navigator.standalone || matchMedia("(display-mode: standalone)").matches;
 if (standalone) document.getElementById("tip").textContent = "Dit icoon staat als webapp op je beginscherm. Haal hem weg en voeg hem opnieuw toe met Open als webapp uit.";
-else if (/[?&]go/.test(location.search)) location.replace("https://claude.ai/artifact/5QXU1etAB5mA22uaUU4sio");
+else if (/[?&]go(&|$)/.test(location.search) || (history.length <= 1 && !document.referrer)) location.replace("https://claude.ai/artifact/5QXU1etAB5mA22uaUU4sio");
 else history.replaceState(null, "", "?go");
 </script>
 </body>
