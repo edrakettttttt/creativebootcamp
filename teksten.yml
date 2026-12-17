@@ -33,7 +33,7 @@ hero:
   # regel3_accent krijgt de rode streep eronder, regel3_na plakt er direct achter.
   regel3_accent: "slop"
   regel3_na: "."
-  intro: "Vraag AI om een cijfer en je krijgt een 7. Die 7 belandt ook in je content en je plannen. Creative Bootcamp traint je team in 90 dagen om daar bovenuit te komen."
+  intro: "Vraag AI om een cijfer tussen 0 en 10, en je krijgt altijd een 7. Die 7 belandt ook in je content en je plannen. Creative Bootcamp traint je team in 90 dagen om daar bovenuit te komen."
   knop1: "plan een kennismaking"
   knop2: "bekijk het traject"
   handschrift_regel1: "AI-training voor"
