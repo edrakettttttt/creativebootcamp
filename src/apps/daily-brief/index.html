@@ -13,10 +13,14 @@
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FBFEF9;color:#1A1A1A;font:600 17px -apple-system,system-ui,sans-serif}a{color:inherit}</style>
 </head>
 <body>
-<p style="text-align:center;line-height:1.6"><img src="icon-180.png" width="120" height="120" alt="" style="border-radius:27px;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><br>Daily Brief<br><span style="font-weight:400;font-size:15px">Tik op Deel en kies Zet op beginscherm.<br>Laat Open als webapp aan.<br><br><a href="https://claude.ai/artifact/S5T659yaKcqBhy89Li7qrT">Of open de app direct</a></span></p>
+<p style="text-align:center;line-height:1.6"><img src="icon-180.png" width="120" height="120" alt="" style="border-radius:27px;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><br>Daily Brief<br><span style="font-weight:400;font-size:15px"><span id="tip">Tik op Deel, kies Zet op beginscherm en zet Open als webapp uit.</span><br><br><a href="https://claude.ai/artifact/S5T659yaKcqBhy89Li7qrT">Of open de app direct</a></span></p>
 <script>
-// Alleen vanaf het beginscherm (webapp) meteen door. In Safari blijf je hier, zodat je hem kunt toevoegen.
-if (navigator.standalone || matchMedia("(display-mode: standalone)").matches) location.replace("https://claude.ai/artifact/S5T659yaKcqBhy89Li7qrT");
+// Vanaf het beginscherm (Safari-bladwijzer met ?go): direct door naar de app, in Safari waar je bent ingelogd.
+// Bij een gewoon bezoek wordt het adres stil ?go, zodat Zet op beginscherm dat adres bewaart.
+var standalone = navigator.standalone || matchMedia("(display-mode: standalone)").matches;
+if (standalone) document.getElementById("tip").textContent = "Dit icoon staat als webapp op je beginscherm. Haal hem weg en voeg hem opnieuw toe met Open als webapp uit.";
+else if (/[?&]go/.test(location.search)) location.replace("https://claude.ai/artifact/S5T659yaKcqBhy89Li7qrT");
+else history.replaceState(null, "", "?go");
 </script>
 </body>
 </html>
