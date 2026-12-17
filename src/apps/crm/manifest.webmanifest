@@ -1,8 +1,9 @@
 {
   "name": "CRM",
   "short_name": "CRM",
-  "start_url": "https://claude.ai/artifact/KpVmtB9Pz8ZVraRAHLn3EB",
-  "display": "browser",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
   "background_color": "#FBFEF9",
   "theme_color": "#FBFEF9",
   "icons": [

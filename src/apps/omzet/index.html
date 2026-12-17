@@ -13,11 +13,10 @@
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FBFEF9;color:#1A1A1A;font:600 17px -apple-system,system-ui,sans-serif}a{color:inherit}</style>
 </head>
 <body>
-<p style="text-align:center;line-height:1.6">Omzet<br><span style="font-weight:400;font-size:15px">Deel &gt; Zet op beginscherm<br><a href="https://claude.ai/artifact/TnMnCJ6H4tEiKiKg8fH9pz">of open de app</a></span></p>
+<p style="text-align:center;line-height:1.6"><img src="icon-180.png" width="120" height="120" alt="" style="border-radius:27px;box-shadow:0 0 0 1px rgba(0,0,0,.08)"><br>Omzet<br><span style="font-weight:400;font-size:15px">Tik op Deel en kies Zet op beginscherm.<br>Laat Open als webapp aan.<br><br><a href="https://claude.ai/artifact/TnMnCJ6H4tEiKiKg8fH9pz">Of open de app direct</a></span></p>
 <script>
-// Vanaf het beginscherm opent dit icoon een nieuw tabblad (of een webapp) en stuurt meteen door.
-// Via het overzicht op /apps/ kom je met geschiedenis binnen: dan blijf je hier staan om hem toe te voegen.
-if (navigator.standalone || history.length <= 1) location.replace("https://claude.ai/artifact/TnMnCJ6H4tEiKiKg8fH9pz");
+// Alleen vanaf het beginscherm (webapp) meteen door. In Safari blijf je hier, zodat je hem kunt toevoegen.
+if (navigator.standalone || matchMedia("(display-mode: standalone)").matches) location.replace("https://claude.ai/artifact/TnMnCJ6H4tEiKiKg8fH9pz");
 </script>
 </body>
 </html>

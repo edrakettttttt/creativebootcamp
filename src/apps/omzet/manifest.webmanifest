@@ -1,8 +1,9 @@
 {
   "name": "Omzet",
   "short_name": "Omzet",
-  "start_url": "https://claude.ai/artifact/TnMnCJ6H4tEiKiKg8fH9pz",
-  "display": "browser",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
   "background_color": "#FBFEF9",
   "theme_color": "#FBFEF9",
   "icons": [
