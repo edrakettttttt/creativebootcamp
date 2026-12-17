@@ -20,7 +20,7 @@ instellingen:
   calendly: "https://calendly.com/harmteunisse/ask-me-anything-about-ai"
   email: "info@harmteunisse.nl"
   # Sleutel van web3forms.com. Daarmee komen formulieren in je mail binnen.
-  web3forms_sleutel: "VUL-HIER-JE-SLEUTEL-IN"
+  web3forms_sleutel: "fb33a7de-ef79-4b15-800b-893a8549a902"
 
 menu:
   midden: "een nieuw soort AI-training · 90 dagen"
