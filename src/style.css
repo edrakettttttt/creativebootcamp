@@ -413,3 +413,23 @@ html.js .hero:not(.play) .art-arrow{opacity:0;transition:none}
 /* handschrift links van de foto houden, ook op tablet en mobiel */
 @media (max-width:900px){.art-note{left:-14%}}
 @media (max-width:600px){.art-note{left:-8%}}
+
+/* ===== kop in twee stemmen: klein en breed, dan groot en smal ===== */
+.line{font-size:calc(var(--fs,12)*1cqw)}
+.line:not(:last-child){--fit:150}
+.line:last-child{--fit:50;--fs:27}
+html.js .hero:not(.play) .line:last-child .line-in{font-stretch:95%}
+.line:last-child{margin-top:.02em}
+/* tussenkoppen: smal en groot, met het accent als brede sticker */
+.h2,.avg-grid .h2,.about .h2{font-stretch:56%}
+.h2 em,.avg-grid .h2 em,.about .h2 em,.dlg h2 em{display:inline-block;font-stretch:150%;font-size:.46em;line-height:1;letter-spacing:0;padding:.3em .5em .34em;border-radius:.36em;background:var(--sb,var(--lemon));color:var(--sf,var(--ink));transform:rotate(var(--sr,-2.5deg));vertical-align:.38em;margin-inline:.08em;white-space:nowrap}
+#middelmaat .h2 em{--sb:var(--tomato);--sr:2deg}
+#traject .h2 em{--sb:var(--cobalt);--sf:var(--paper);--sr:2deg}
+#aanbod .h2 em{--sb:var(--pink)}
+#trainer .h2 em{--sb:var(--green);--sr:2deg}
+/* intro onder de kop: op desktop over de volle breedte, knoppen eronder */
+@media (min-width:901px){.hero-sub{grid-template-columns:minmax(0,1fr);gap:24px}.hero-sub .lede{max-width:none}}
+/* kop boven de gele cirkel houden */
+.hero-h{position:relative;z-index:2}
+/* domeinen: intro naast de kop bovenaan uitlijnen */
+@media (min-width:901px){.dom-top{align-items:start}.dom-top .lede{padding-top:.55em}}

@@ -9,20 +9,22 @@ const hero=$('#hero'),intro=$('#intro');
 /* rangstrepen: domein n krijgt n chevrons */
 $$('.dom-n').forEach((el,i)=>{const NS='http://www.w3.org/2000/svg',r=document.createElement('span');r.className='rank';r.setAttribute('aria-hidden','true');for(let k=0;k<=i;k++){const s=document.createElementNS(NS,'svg'),u=document.createElementNS(NS,'use');s.setAttribute('viewBox','0 0 100 60');u.setAttribute('href','#s-chev');s.appendChild(u);r.appendChild(s)}el.appendChild(r)});
 
-/* kopregels uitrekken tot de volle maat.
+/* Kop in twee stemmen: de eerste regels klein en breed, de laatste regel groot en smal.
+   De lettergrootte wordt zo gekozen dat de regels de volle breedte vullen.
    Meten gebeurt op een onzichtbare kopie, zodat de zichtbare kop nooit verspringt. */
 function fit(){
-  const box=$('.hero-h'),h1=box&&$('h1',box);if(!h1)return;const W=box.clientWidth-2;if(W<=0)return;
-  $$('.line',hero).forEach(line=>{
+  const box=$('.hero-h'),h1=box&&$('h1',box);if(!h1)return;const B=box.clientWidth,W=B-2;if(W<=0)return;
+  const lines=$$('.line',hero);if(!lines.length)return;
+  const width=(line,stretch)=>{
     const c=$('.line-in',line).cloneNode(true);
     c.removeAttribute('class');c.setAttribute('aria-hidden','true');
-    c.style.cssText='position:absolute;left:-9999px;top:0;display:inline-block;white-space:nowrap;visibility:hidden;pointer-events:none;transition:none;transform:none';
-    h1.appendChild(c);
-    let lo=50,hi=150;
-    for(let i=0;i<8;i++){const mid=(lo+hi)/2;c.style.fontStretch=mid+'%';if(c.getBoundingClientRect().width>W)hi=mid;else lo=mid}
-    c.remove();
-    const v=lo.toFixed(1);if(line.style.getPropertyValue('--fit')!==v)line.style.setProperty('--fit',v);
-  });
+    c.style.cssText='position:absolute;left:-9999px;top:0;display:inline-block;white-space:nowrap;visibility:hidden;pointer-events:none;transition:none;transform:none;font-size:100px;font-stretch:'+stretch+'%';
+    h1.appendChild(c);const w=c.getBoundingClientRect().width;c.remove();return w;
+  };
+  const set=(line,px)=>{const v=(px/B*100).toFixed(2);if(line.style.getPropertyValue('--fs')!==v)line.style.setProperty('--fs',v)};
+  const punch=lines[lines.length-1],lead=lines.slice(0,-1);
+  if(lead.length){const widest=Math.max(...lead.map(l=>width(l,150)));if(widest>0)lead.forEach(l=>set(l,Math.min(100*W/widest,B*.2)))}
+  const pw=width(punch,50);if(pw>0)set(punch,Math.min(100*W/pw,B*.4));
 }
 if(document.fonts){document.fonts.ready.then(fit);document.fonts.addEventListener&&document.fonts.addEventListener('loadingdone',fit);document.fonts.load&&document.fonts.load("850 80px Anybody").then(fit,()=>{})}
 addEventListener('resize',fit);addEventListener('load',fit);fit();
